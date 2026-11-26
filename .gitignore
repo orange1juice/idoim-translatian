@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.key
+*.pem
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.npz
+*.npy
+*.csv
+*.xlsx
+*.jsonl
